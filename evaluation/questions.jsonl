@@ -1,0 +1,15 @@
+{"question":"What is the primary objective of the report?","expected_answer":"The primary objective stated in the report.","answerable":true}
+{"question":"Which methodology does the document use?","expected_answer":"The methodology described in the document.","answerable":true}
+{"question":"What limitation is explicitly mentioned?","expected_answer":"The limitation explicitly mentioned in the document.","answerable":true}
+{"question":"What year was the study conducted?","expected_answer":"The year stated in the document.","answerable":true}
+{"question":"Who is the intended audience?","expected_answer":"The audience identified by the document.","answerable":true}
+{"question":"What are the three key findings?","expected_answer":"The three findings listed in the source.","answerable":true}
+{"question":"What recommendation does the author make?","expected_answer":"The recommendation made by the author.","answerable":true}
+{"question":"How does the document define its central term?","expected_answer":"The definition provided by the document.","answerable":true}
+{"question":"What data source is cited?","expected_answer":"The data source named in the document.","answerable":true}
+{"question":"What is the stated conclusion?","expected_answer":"The conclusion stated in the source.","answerable":true}
+{"question":"What budget was approved for the project?","expected_answer":"I could not find this in the document","answerable":false}
+{"question":"Who won the championship in 2024?","expected_answer":"I could not find this in the document","answerable":false}
+{"question":"What is the author's home address?","expected_answer":"I could not find this in the document","answerable":false}
+{"question":"What will the weather be tomorrow?","expected_answer":"I could not find this in the document","answerable":false}
+{"question":"What is the current stock price?","expected_answer":"I could not find this in the document","answerable":false}

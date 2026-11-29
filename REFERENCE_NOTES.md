@@ -1,0 +1,5 @@
+# Reference notes
+
+DocuQA was informed by the tutorial [Building a RAG Chatbot with FastAPI, OpenAI, and Streamlit](https://thepythoncode.com/article/build-rag-chatbot-fastapi-openai-streamlit). The tutorial demonstrates a simple flow: parse uploaded PDFs, store LangChain documents in a Chroma vector store, retrieve chunks for a query, pass the context to an OpenAI chat model, expose FastAPI upload/search/ask routes, and call those routes from Streamlit.
+
+This project keeps that useful separation of concerns but does not copy the tutorial implementation. It adds page-preserving extraction, deterministic chunking, file-size validation, a health endpoint, explicit citation objects, a retrieved-chunks inspector, a provider-independent offline fallback, focused tests, an evaluation set, typed API contracts, and Vercel deployment configuration. The answer policy is stricter: the model is instructed to answer only from retrieved context, and the app uses the exact fallback sentence `I could not find this in the document` when evidence is insufficient.
